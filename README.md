@@ -77,6 +77,7 @@ My goal: to combine my experience in IT systems with my newly acquired developme
 Here you will find my various projects and experiments, developed as part of my training or as personal projects.
 
 - [Oclock Student News](https://cavox.github.io/Oclock-Student-news/) / [Oclock Student News v2](https://cavox.github.io/Oclock-Student-news-v2/)
+- [Heros League](https://cavox.github.io/Heros-League/)
 
 Each project is an opportunity to put my knowledge into practice, improve my skills and explore new technologies.
 
