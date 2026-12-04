@@ -24,6 +24,7 @@ Mon objectif : mettre à profit mon expérience des systèmes informatiques et m
 **En cours d'apprentissage**
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=plastic&logo=javascript&logoColor=black)
+![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=plastic&logo=svelte&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=plastic&logo=nodedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=plastic&logo=react&logoColor=black)
 
